@@ -25,3 +25,7 @@ doc88.com##div.activelist:nth-child(11) > div.mainpart:first-child > div.columns
 doc88.com##div.activelist:nth-child(11) > div.mainpart:first-child > div.columns-ad:last-child > div.qrcode > p:last-child
 doc88.com###readEndDiv
 doc88.com##div.activelist:nth-child(11) > div.mainpart:first-child > div.columns-ad:last-child > div.qrcode
+!提升稿定PS在线使用的沉浸感
+gaoding.com###app > section.page-main > div.main__nav:first-child
+!修复知乎无故显示“修改问题”弹窗的bug
+zhihu.com##.Modal-wrapper
